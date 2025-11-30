@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Drone 3D Editor (Vite + Three.js)</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+
+<body>
+
+  <!-- nguyên giao diện của bạn giữ nguyên -->
+  <!-- (copy từ index.html cũ) -->
+
+  <div id="app">
+    <header>
+      <div class="brand">Drone 3D Editor</div>
+      <div class="top-actions">
+        <button id="btnAddDrone">+ Add Drone</button>
+        <button id="btnDuplicate">Duplicate</button>
+        <button id="btnDelete">Delete</button>
+        <button id="btnAlignX">Align X</button>
+        <button id="btnAlignY">Align Y</button>
+        <button id="btnSnap">Snap: <span id="snapState">ON</span></button>
+        <button id="btnExport">Export JSON</button>
+        <input id="fileInput" type="file" accept=".json" />
+      </div>
+    </header>
+
+    <main>
+      <div id="viewport"></div>
+
+      <aside id="sidebar">
+        <!-- nguyên sidebar của bạn -->
+        <!-- không thay đổi gì -->
+        … (copy from your file) …
+      </aside>
+    </main>
+
+    <footer>
+      <small>Drone 3D Editor — chạy bằng Vite</small>
+    </footer>
+  </div>
+
+  <!-- ENTRY MODULE -->
+  <script type="module" src="/src/editor.js"></script>
+
+</body>
+</html>
